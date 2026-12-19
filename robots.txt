@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zoet.sssnto.cn/sitemap.xml
